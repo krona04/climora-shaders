@@ -1,0 +1,4 @@
+#version 430 compatibility
+#define VSH
+#define WORLD_END
+#include "/program/trace.glsl"
